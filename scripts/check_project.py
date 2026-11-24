@@ -30,8 +30,8 @@ def check(root: Path = ROOT) -> None:
     spec = load_catalogue(root / "catalogue.yaml")
     ids = [m["id"] for m in spec["maps"]]
     require(
-        len(ids) == 36,
-        "catalogue.yaml:$.maps: expected 36 public maps",
+        len(ids) == 37,
+        "catalogue.yaml:$.maps: expected 37 public maps",
     )
     expected = {
         f"{LEVEL}{i}{tag}.{ext}" for i in ids for tag in ("", "-blank") for ext in ("svg", "png")

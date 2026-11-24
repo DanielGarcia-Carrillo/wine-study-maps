@@ -1109,6 +1109,26 @@ maps:
     parent: Catalunya
     tier: 2
     extent: small
+- id: jerez
+  title: Jerez
+  country:
+  - ESP
+  bbox: auto
+  pad: 0.3
+  base:
+  - land
+  - coastline
+  - borders
+  - rivers
+  - lakes
+  - places
+  regions:
+  - name: Jerez
+    pdo: PDO-ES-A1483
+    wikidata: Q12303
+    wd_desc: municipality and city in the Province of Cádiz, Spain
+    tier: 1
+    extent: medium
 - id: germany
   title: Germany
   country:
